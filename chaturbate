@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_keyword": [
+        "chaturbate",
+        "highwebmedia",
+        "mmcdn"
+      ],
+      "domain_suffix": [
+        "chaturbate.com",
+        "chaturbate.eu",
+        "chaturbate.global",
+        "chaturbate.org",
+        "highwebmedia.com",
+        "mmcdn.com"
+      ]
+    }
+  ]
+}
